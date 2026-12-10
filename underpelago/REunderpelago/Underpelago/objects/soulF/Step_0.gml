@@ -139,8 +139,8 @@ else if (room == itemScreen) {
 	var buttonY = 424
 	
 	var buttonPressed = {
-		x: 150,
-		y: 340
+		x: 48,
+		y: 263
 	}
 	
 	if (actOption && keyboard_check_pressed(vk_enter)) {
